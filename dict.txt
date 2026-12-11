@@ -105,6 +105,7 @@ Keymap
 Kintex
 Kria
 LFSR
+LOCALAPPDATA
 LPDDR
 LTSSM
 LUTRAM
@@ -211,6 +212,7 @@ UEFI
 UNDRIVEN
 UNUSEDPARAM
 UNUSEDSIGNAL
+USERPROFILE
 UVM_NOCOMPARE
 UVM_NOPACK
 UVM_NOPRINT
@@ -517,6 +519,7 @@ pypi
 pypirc
 pythonpath
 pythontex
+pythonw
 pytype
 ramstyle
 randperm

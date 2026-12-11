@@ -15,6 +15,7 @@ pyenv
 pygments
 pypi
 pythonpath
+pythonw
 newmodule
 seval
 timespec
