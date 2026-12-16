@@ -104,6 +104,7 @@ JTAG
 Karatsuba
 Keymap
 Kintex
+Kittel
 Kria
 LFSR
 LOCALAPPDATA
@@ -196,6 +197,7 @@ Simulink
 SpiX
 Stratix
 Strogatz
+Suhl
 Synthesizable
 TDATA
 TEXDIR

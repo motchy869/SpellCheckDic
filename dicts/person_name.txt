@@ -9,6 +9,7 @@ Gantt
 Grassmann
 Hann
 Karatsuba
+Kittel
 Levinson
 Maclaurin
 Miyauchi
@@ -20,6 +21,7 @@ Savart
 Schwarz
 Seidel
 Strogatz
+Suhl
 Thevenin
 Vandermonde
 Yarlagadda
