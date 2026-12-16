@@ -223,6 +223,7 @@ VHDL
 VLNV
 VRAM
 VRFC
+VSWR
 Vandermonde
 Verible
 Verts
