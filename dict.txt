@@ -75,6 +75,7 @@ Efinix
 FBGA
 FFTW
 FWFT
+Friis
 Frobenius
 GDDR
 GKJL

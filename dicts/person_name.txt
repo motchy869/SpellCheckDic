@@ -5,6 +5,7 @@ Cassegrain
 Chebyshev
 Civita
 Durbin
+Friis
 Gantt
 Grassmann
 Hann
